@@ -20,7 +20,7 @@ import { pathToFileURL } from "node:url";
 
 const [, , shotFile, format = "portrait", onlyId] = process.argv;
 if (!shotFile) throw new Error("Usage: record-site.mjs <shots.mjs> <portrait|landscape>");
-const { name, shots } = await import(pathToFileURL(path.resolve(shotFile)).href);
+const { name, shots, css: globalCss = "" } = await import(pathToFileURL(path.resolve(shotFile)).href);
 
 const FPS = 30;
 const FORMATS = {
@@ -87,6 +87,7 @@ if (fmt.mobile) {
   await send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
 }
 
+let shotCss = "";
 async function navigate(url) {
   const loaded = new Promise((r) => {
     const l = (m) => { if (m.method === "Page.loadEventFired") { listeners.splice(listeners.indexOf(l), 1); r(); } };
@@ -101,6 +102,9 @@ async function navigate(url) {
     if (b) b.click();
   })()`);
   await sleep(600);
+  // Hide anything the shot list says should not be on screen (dev badges etc.).
+  const css = globalCss + shotCss;
+  if (css) await evaluate(`(() => { const st = document.createElement('style'); st.textContent = ${JSON.stringify(css)}; document.head.appendChild(st); })()`);
 }
 
 // One shot = a directory of frames turned into one MP4.
@@ -141,8 +145,11 @@ async function recordShot(index, shot) {
       for (const ch of text) { await send("Input.insertText", { text: ch }); await frame(); await frame(); }
     },
     click: async (selector) => { await evaluate(`document.querySelector(${JSON.stringify(selector)})?.click()`); },
+    // Go to another page mid-shot (not captured until the next hold or scroll).
+    goto: (url) => navigate(url),
   };
 
+  shotCss = shot.css || "";
   await navigate(shot.url);
   await shot.run(api);
   const out = path.join(outDir, `${String(index + 1).padStart(2, "0")}-${shot.id}.mp4`);
