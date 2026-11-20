@@ -1,5 +1,6 @@
 // Parts plan for video 02 (docs/videos/02-sca-properties-whatsapp.md):
-// four portrait WhatsApp Status clips, Claire narrating.
+// four portrait WhatsApp Status clips, Claire narrating. The video sells CRM
+// Solutions (a website with a built-in CRM); SCA Properties is the proof.
 // Built by scripts/video/build-status-parts.mjs. One scene per voice line,
 // in the order of scripts/video/lines/02-sca-properties.mjs.
 //
@@ -101,12 +102,13 @@ export function card(c) {
         <img src="${SCA_LOGO}" style="width:560px;margin-top:-260px">
         <div style="font-size:84px;font-weight:800;color:var(--ink);line-height:1.1;margin-top:90px">See it working<br>for yourself</div>
         <div style="font-size:66px;font-weight:800;color:var(--white);background:var(--brand);padding:30px 50px;border-radius:24px;margin-top:70px">www.sca-properties.co.za</div>
-        <div style="font-size:52px;font-weight:600;color:hsl(239 20% 35%);line-height:1.3;margin-top:80px">Could something like this fit<br>your business in 2027?</div></div>`;
+        <div style="font-size:52px;font-weight:600;color:hsl(239 20% 35%);line-height:1.3;margin-top:80px">Website and built-in CRM<br>by CRM Solutions</div></div>`;
     case "end-crm":
       // CRM Solutions' own colours (from its logo), not SCA's.
       return `<div class="card" style="background:#071A2B;color:#F8F4EC">
         <img src="${CRM_LOGO}" style="width:760px;margin-top:-200px">
-        <div style="font-size:84px;font-weight:800;margin-top:120px">Book a Discovery Call</div>
+        <div style="font-size:50px;font-weight:600;opacity:.85;margin-top:70px">Websites with a built-in CRM</div>
+        <div style="font-size:84px;font-weight:800;margin-top:90px">Book a Discovery Call</div>
         <div style="font-size:80px;font-weight:800;color:#E67C58;margin-top:40px;letter-spacing:-.01em;white-space:nowrap">crmsolutions.app/call</div>
         <div style="font-size:50px;font-weight:600;margin-top:90px;opacity:.9">Ignatius Ackermann</div>
         <div style="font-size:56px;font-weight:700;margin-top:16px">076 180 9799 <span style="opacity:.7;font-weight:600">(WhatsApp)</span></div></div>`;
@@ -120,41 +122,39 @@ export const parts = [
     scenes: [
       { card: { kind: "clock" }, caption: "22:10. A Tuesday on the South Coast." },
       { photo: `${SCA}/public/place/hero-holiday-complex.jpg`, dim: 0.28, caption: "Arrears. A leaking roof.<br>An agent nobody can reach." },
-      { card: { kind: "search" }, caption: "She can&rsquo;t let it go." },
-      { card: { kind: "results" }, caption: "The next two minutes decide it." },
-      { card: { kind: "next", title: "What she found", sub: "Part 2" }, caption: null },
+      { card: { kind: "search" }, caption: "Most websites are brochures." },
+      { card: { kind: "results" }, caption: "Would yours win her tonight?" },
+      { card: { kind: "next", title: "A website with a built-in CRM", sub: "Part 2" }, caption: null },
     ],
   },
   {
     id: "part2", tag: "2/4",
     scenes: [
-      { clip: "01-p2-hero", caption: "Durban to Margate." },
-      { clip: "02-p2-hero-line", from: 1, caption: "Books kept by accountants.<br>A report pack every month." },
-      { clip: "03-p2-guides", caption: "Every question, answered tonight." },
+      { clip: "02-p2-hero-line", caption: "Built by <b>CRM Solutions</b>." },
+      { clip: "03-p2-guides", caption: "Questions answered at midnight." },
       { clip: "04-p2-health-check", from: 1.5, caption: "Where does my scheme stand?" },
-      { clip: "05-p2-proposal", caption: "<b>22:40.</b> Proposal requested." },
-      { card: { kind: "next", title: "The next morning", sub: "Part 3" }, caption: null },
+      { clip: "05-p2-proposal", caption: "<b>22:40.</b> Enquiry captured.<br>Reference sent." },
+      { card: { kind: "next", title: "Nobody was awake. Nothing was lost.", sub: "Part 3" }, caption: null },
     ],
   },
   {
     id: "part3", tag: "3/4",
     scenes: [
       { clip: "06-p3-book", caption: "Booked. No phone tag." },
-      { clip: "07-p3-portal", demo: true, caption: "Every owner. One portal." },
-      { clip: "08-p3-install", caption: "On her home screen." },
-      { clip: "09-p3-claire-corner", caption: "<b>Soon:</b> questions answered out loud." },
-      { card: { kind: "share" }, caption: "Sent to the other trustees." },
-      { card: { kind: "next", title: "What this means for you", sub: "Part 4" }, caption: null },
+      { clip: "08-p3-office", demo: true, caption: "One screen for the whole office." },
+      { clip: "07-p3-portal", demo: true, caption: "Every owner. Their own login." },
+      { clip: "09-p3-claire-corner", caption: "Claire answers out loud,<br>day or night." },
+      { card: { kind: "next", title: "What would this do for your business?", sub: "Part 4" }, caption: null },
     ],
   },
   {
-    id: "part4", tag: "4/4", tempo: 1.08,
+    id: "part4", tag: "4/4",
     scenes: [
       { photo: POOL, dim: 0.2, caption: "They&rsquo;d already decided." },
-      { clip: "10-p4-pullback", caption: "The website did the explaining." },
-      { card: { kind: "line", text: "Picture your business in 2027." }, caption: null },
+      { clip: "10-p4-pullback", caption: "Wins the client. Books the meeting.<br>Looks after them." },
+      { card: { kind: "line", text: "Your business in 2027:<br>website, CRM<br>and a voice like Claire." }, caption: null },
       { card: { kind: "end-site" }, caption: null, zoom: 0.03 },
-      { card: { kind: "end-crm" }, caption: null, zoom: 0.02, hold: 3, noTag: true },
+      { card: { kind: "end-crm" }, caption: null, zoom: 0.02, hold: 3.5, noTag: true },
     ],
   },
 ];

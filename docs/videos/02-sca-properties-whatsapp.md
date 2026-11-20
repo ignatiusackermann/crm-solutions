@@ -1,5 +1,11 @@
 # Video 02 — SCA Properties, WhatsApp Status in 4 parts (for Mon 23 Nov 2026)
 
+> **Revised Sat 21 Nov 2026 (Ignatius):** the video sells **CRM Solutions**: a website with a built-in CRM and what it
+> does for a business. SCA Properties is the proof, Claire the credibility. The current words are in
+> `scripts/video/lines/02-sca-properties.mjs` and the captions in `scripts/video/parts/02-sca-properties.mjs`;
+> the tables below are the first draft. Claire is voiced with her real Gemini Live voice (`scripts/video/live-voice.mjs`),
+> not the text-to-speech model. Part 3 says she answers out loud now, so her key must be live on the site before Monday.
+
 **Narrator:** Claire, SCA Properties' own voice (she presents her own site).
 **Format:** portrait 9:16, four clips of under 60 s each, posted one after the other on WhatsApp Status
 on Monday morning (the way the AestheticBiz video went out in three parts).

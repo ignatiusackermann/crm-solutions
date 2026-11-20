@@ -116,6 +116,24 @@ export const shots = [
     },
   },
   {
+    id: "p3-office",
+    url: `${SITE}/portal/login`,
+    run: async (s) => {
+      // The office side of the CRM, signed in as the seeded DEMO office user, off camera.
+      await s.evaluate(`document.querySelector('#portal-email').value = 'office@sca-demo.test'; document.querySelector('#portal-password').value = 'demo-office-2026';`);
+      await s.click("form button[type=submit]");
+      await new Promise((r) => setTimeout(r, 4000));
+      await s.goto(`${SITE}/portal/admin`);
+      // Only the labelled demo booking on screen: drop any local test booking with a real address.
+      await s.evaluate(`document.querySelectorAll('table.data tbody tr').forEach(tr => { if (!/sca-demo\.test/.test(tr.textContent)) tr.remove(); })`);
+      // Open on the Money section (the live diary has no demo bookings to show).
+      await s.evaluate(`(() => { const h = [...document.querySelectorAll('h2')].find(e => e.textContent.trim() === 'Money'); if (h) scrollTo(0, h.getBoundingClientRect().top + scrollY - 150); })()`);
+      await s.hold(1.5);
+      await s.scrollTo(0.32, 7);
+      await s.hold(1.5);
+    },
+  },
+  {
     id: "p3-install",
     css: ".pwa-card{visibility:visible!important}",
     url: `${SITE}/guides`,
