@@ -119,6 +119,8 @@ while (!(await isDone())) {
   await sleep(500);
 }
 await sleep(1500); // hold the closing scene
+// A still screen sends no frames, so the last frame is held until the moment recording stopped.
+const stopWall = Date.now() / 1000;
 await send("Page.stopScreencast");
 // Fetch the voice in batches: one large reply over a busy connection can take
 // longer than the time limit.
@@ -139,12 +141,12 @@ const t0 = frames[0].t;
 
 // Picture: variable frame rate from the real timestamps.
 const list = frames.map((f, i) => {
-  const dur = i + 1 < frames.length ? frames[i + 1].t - f.t : 1 / 30;
+  const dur = i + 1 < frames.length ? frames[i + 1].t - f.t : Math.max(1 / 30, stopWall - f.t);
   return `file '${f.file.replace(/\\/g, "/")}'\nduration ${Math.max(dur, 0.001).toFixed(4)}`;
 }).join("\n") + `\nfile '${frames[frames.length - 1].file.replace(/\\/g, "/")}'\n`;
 const listFile = path.join(frameDir, "frames.txt");
 writeFileSync(listFile, list);
-const total = frames[frames.length - 1].t - t0;
+const total = Math.max(frames[frames.length - 1].t, stopWall) - t0;
 
 // Sound: place each chunk at its playback time, converted to the video clock.
 const rate = tour.rate || 24000;
@@ -166,6 +168,13 @@ if (tour.chunks?.length && sync) {
   writeFileSync(audioFile, Buffer.concat([h, pcm]));
 } else {
   console.log("  ! no audio captured from the page (window.__sandyTour.chunks/sync missing)");
+}
+
+// Each line's start on the video clock, so the take can be cut into parts (cut-tour-parts.mjs).
+if (sync) {
+  const offset = sync.wall - sync.ctx - t0;
+  const timed = (tour.lines || []).map((l) => ({ ...l, video: +(l.startedAt + offset).toFixed(3) }));
+  writeFileSync(path.join(outDir, `${format}-lines.json`), JSON.stringify({ total: +total.toFixed(3), lines: timed }, null, 2));
 }
 
 const out = path.join(outDir, `${format}.mp4`);

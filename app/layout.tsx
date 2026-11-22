@@ -65,7 +65,7 @@ export const metadata: Metadata = {
  */
 const armMotion = [
   "var p = location.pathname;",
-  "if (p.indexOf('/admin') !== 0 && p.indexOf('/client') !== 0) {",
+  "if (p.indexOf('/admin') !== 0 && p.indexOf('/client') !== 0 && p.indexOf('/video') !== 0) {",
   "  document.documentElement.classList.add('motion-ready');",
   "  window.__motionFailsafe = setTimeout(function () {",
   "    document.documentElement.classList.remove('motion-ready');",
