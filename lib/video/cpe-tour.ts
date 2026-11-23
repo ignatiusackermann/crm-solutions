@@ -9,19 +9,16 @@
  * Aim: each chapter about 50 seconds, so every part fits a 60-second Status.
  */
 
-/** `caption` is the on-screen text when it should differ from what she says (numbers, web addresses). */
-export type TourLine = { section: string; words: string; caption?: string; pan?: number; chapter?: number };
+import type { TourAgent, TourChapter, TourLine } from "./tour-types";
 
-export const PEARL = {
-  /** Pearl on coastalpreferredescapes.co.za: PEARL_MODEL in CPE's api/voice/token route, no voiceName (the Live default you picked). */
-  model: "gemini-3.8-live",
-};
+/** Pearl on coastalpreferredescapes.co.za: PEARL_MODEL in CPE's api/voice/token route, no voiceName (the Live default you picked). */
+export const AGENT: TourAgent = { id: "cpe", name: "Pearl", model: "gemini-3.8-live" };
 
 export const TOUR_INSTRUCTION = `You are Pearl, the membership assistant on the Coastal Preferred Escapes website. You are recording the narration for a short video, in one take.
 When the user sends a line, read it aloud EXACTLY as written, word for word: add nothing, leave nothing out, no greeting, no comment, no question.
 Speak warmly and brightly, like a friendly South African woman telling a short true-to-life story. Speak at a calm, natural pace. Keep the same voice, pitch and energy for every line.`;
 
-export const CHAPTERS = [
+export const CHAPTERS: TourChapter[] = [
   { n: 1, title: "Nine o'clock on a Sunday night" },
   { n: 2, title: "She applies. Nothing gets lost." },
   { n: 3, title: "Monday morning at the office" },

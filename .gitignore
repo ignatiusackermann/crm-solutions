@@ -61,3 +61,9 @@ tsconfig.tsbuildinfo
 
 # Recorded video clips (large; kept out of git)
 video-assets/
+
+# Video 04 office screens: real Lava-SA customer data (blurred). Local only, never published.
+public/video/lava/office.jpg
+public/video/lava/orders.jpg
+public/video/lava/chats.jpg
+public/video/lava/customers.jpg

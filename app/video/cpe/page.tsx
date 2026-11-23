@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { CpeFilm } from "./cpe-film";
-import "./film.css";
+import "../film.css";
 
 /**
  * Video 03: Pearl walks through Coastal Preferred Escapes in ONE take (a CRM Solutions ad).

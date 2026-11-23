@@ -1,4 +1,4 @@
-/* Video 03 tour page (/video/cpe): a 9:16 film, one scene per screen height.
+/* Narrated video tours (/video/cpe, /video/lava): a 9:16 film, one scene per screen height.
    Colours come from the site tokens in globals.css only. */
 
 .vf { background: var(--midnight); color: var(--white); max-width: 540px; margin: 0 auto; position: relative; }
@@ -27,7 +27,7 @@
 .vf-logo { width: 320px; margin-left: -18px; height: auto; margin-bottom: 18px; }
 .vf-cta { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin: 0; color: var(--white); }
 
-/* Screens: a CPE screenshot gliding under a slim top bar, like a screen recording */
+/* Screens: a client-site screenshot gliding under a slim top bar, like a screen recording */
 .vf-shot { background: var(--midnight); }
 .vf-top { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 18px 20px 14px; align-items: center; }
 .vf-top .vf-part { grid-row: span 2; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--copper); color: var(--white); }
@@ -36,7 +36,7 @@
 .vf-screen { flex: 1; margin: 0 14px; border-radius: 18px 18px 0 0; overflow: hidden; background: var(--white); }
 .vf-screen img { display: block; width: 100%; height: auto; transition: transform 6s cubic-bezier(.45, 0, .35, 1); will-change: transform; }
 
-/* Caption: what Pearl is saying, for people watching with the sound off */
+/* Caption: what the agent is saying, for people watching with the sound off */
 .vf-caption { position: fixed; left: 50%; bottom: 0; width: min(540px, 100%); transform: translateX(-50%); padding: 54px 26px 34px;
   /* overlay gradient: transparent to the midnight token */
   background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--midnight) 92%, transparent) 38%);
@@ -57,3 +57,7 @@
 
 /* The Next.js dev badge must not appear in the recording. */
 nextjs-portal { display: none !important; }
+
+/* Office screens: a small note that customer details are blurred on purpose. */
+.vf-private { position: absolute; top: 96px; right: 26px; z-index: 2; padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: var(--midnight); color: var(--mist); box-shadow: 0 0 0 1px var(--line); }
