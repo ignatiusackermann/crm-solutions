@@ -1,5 +1,10 @@
 # Video 05 — Yasuke Safety, four-part WhatsApp Status (plan)
 
+> **25 Nov 2026:** the Reputation Manager was built on Yasuke (commit 3efb137, not pushed).
+> Ignatius dropped Google (no Business Profile link), so part 4 says the approved comment goes
+> on Yasuke's own website. The FINAL words are in `lib/video/yasuke-tour.ts`; the scripts below
+> are the first draft. Site Info says 282 pages (not 288).
+
 Written Tue 24 Nov 2026. Site analysed from the live site (www.yasukesafety.co.za, up 24 Nov)
 and the code in `yasuke-safety/nextjs`. **Plan only — nothing filmed yet.**
 
