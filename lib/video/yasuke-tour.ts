@@ -15,7 +15,8 @@ export const AGENT: TourAgent = { id: "yasuke", name: "Sandy", model: "gemini-3.
 
 export const TOUR_INSTRUCTION = `You are Sandy, the friendly voice assistant on the Yasuke Safety website. Yasuke Safety supplies safety equipment to the mines of Tete, Mozambique. You are recording the narration for a short video, in one take.
 When the user sends a line, read it aloud EXACTLY as written, word for word: add nothing, leave nothing out, no greeting, no comment, no question.
-Speak warmly and confidently, at a calm, natural pace, like a capable woman who knows mining customers well. Say "Bom dia" the Portuguese way. Keep the same voice, pitch and energy for every line.`;
+Speak warmly and confidently, at a calm, natural pace, like a capable woman who knows mining customers well. Keep the same voice, pitch and energy for every line.
+PRONUNCIATION: the company name is written "ya-SOO-keh". Say it in three syllables with the stress on the middle one, SOO, every single time. It is never "YAH-soo-kay", "ya-sook" or "ya-SOO-kay".`;
 
 export const CHAPTERS: TourChapter[] = [
   { n: 1, title: "It lives on his phone" },
@@ -24,19 +25,19 @@ export const CHAPTERS: TourChapter[] = [
   { n: 4, title: "The Reputation Manager" },
 ];
 
-export const TOUR: TourLine[] = [
+const LINES: TourLine[] = [
   // Part 1: the installable app, and found on Google
-  { chapter: 1, section: "y1-open", words: "Bom dia. I'm Sandy, the voice of Yasuke Safety, the P P E supplier to the mines of Tete.", caption: "Bom dia. I'm Sandy, the voice of Yasuke Safety, the PPE supplier to the mines of Tete." },
+  { chapter: 1, section: "y1-open", words: "Hi, I'm Sandy, the voice of Yasuke Safety, the P P E supplier to the mines of Tete.", caption: "Hi, I'm Sandy, the voice of Yasuke Safety, the PPE supplier to the mines of Tete." },
   { section: "y1-home", pan: 0.15, words: "When a mine needs boots by Thursday, where does the storeman look? On his phone." },
   { section: "y1-install", words: "Yasuke's website installs like an app. One tap. No app store, and no fee." },
   { section: "y1-icon", words: "From then on, the Yasuke logo is on his home screen, every time he unlocks his phone. Not the competition's." },
   { section: "y1-offline", pan: 0.1, words: "At the pit, on one bar of signal, the pages he's opened still load." },
   { section: "y1-moatize", pan: 0.35, words: "And before he installs anything, Google finds Yasuke: a page for every mining area, in Portuguese and English." },
-  { section: "y1-score", pan: 0.05, words: "Two hundred and eighty-two pages, averaging a hundred out of a hundred.", caption: "282 pages, averaging 100 out of 100." },
-  { section: "y1-next", words: "Tomorrow: forty new workers start on Thursday." },
+  { section: "y1-score", pan: 0.05, words: "Two hundred and eighty-two pages in all.", caption: "282 pages in all." },
+  { section: "y1-next", words: "Tomorrow: forty new workers start." },
 
   // Part 2: the quote request
-  { chapter: 2, section: "y2-open", words: "Monday, seven in the morning. Forty new haul-truck operators start on Thursday." },
+  { chapter: 2, section: "y2-open", words: "Forty new haul-truck operators start on Thursday." },
   { section: "y2-kits", pan: 0.2, words: "Pedro in stores opens the Yasuke app, and taps PPE kits by job role." },
   { section: "y2-kit", pan: 0.12, words: "Plant operator. He types forty, and the whole kit goes into one quote: boots, two boiler suits each, vests, ear muffs and glasses." },
   { section: "y2-basket", pan: 0.2, words: "Two hundred and forty items, counted for him, with room for more." },
@@ -64,3 +65,8 @@ export const TOUR: TourLine[] = [
   { section: "y4-cta", words: "Book a Discovery Call at C R M solutions dot app slash call, or WhatsApp Ignatius on zero seven six, one eight zero, nine seven, double nine.",
     caption: "Book a Discovery Call at crmsolutions.app/call, or WhatsApp Ignatius on 076 180 9799." },
 ];
+
+/** She reads the company name as "ya-SOO-keh" (as Sandy's own instructions on the site spell it); captions keep "Yasuke". */
+export const TOUR: TourLine[] = LINES.map((l) =>
+  l.words.includes("Yasuke") ? { ...l, words: l.words.replaceAll("Yasuke", "ya-SOO-keh"), caption: l.caption ?? l.words } : l,
+);

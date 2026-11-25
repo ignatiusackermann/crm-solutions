@@ -57,13 +57,12 @@ export function YasukeFilm() {
       {shot("y1-score", 1, "siteinfo", "Site Info")}
       <Card id="y1-next" part={1} dark>
         <p className="vf-kicker">Tomorrow</p>
-        <h2 className="vf-big">40 new workers start Thursday.</h2>
+        <h2 className="vf-big">40 new workers start.</h2>
         <Footer />
       </Card>
 
       {/* Part 2 */}
       <Card id="y2-open" part={2}>
-        <p className="vf-clock">Mon 07:00</p>
         <h2 className="vf-big">40 new workers. 3 days. One quote.</h2>
       </Card>
       {shot("y2-kits", 2, "kits", "PPE kits by job role")}
