@@ -8,4 +8,4 @@ export type TourLine = { section: string; words: string; caption?: string; pan?:
 export type TourChapter = { n: number; title: string };
 
 /** The client site's own voice agent: same model and voice as on the live site. `id` picks the token. */
-export type TourAgent = { id: "cpe" | "lava" | "yasuke"; name: string; model: string; voice?: string };
+export type TourAgent = { id: "cpe" | "lava" | "yasuke" | "cabana"; name: string; model: string; voice?: string };

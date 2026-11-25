@@ -3,10 +3,11 @@ import { getAppEnv } from "@/lib/runtime-env";
 import { AGENT as PEARL } from "@/lib/video/cpe-tour";
 import { AGENT as JANET } from "@/lib/video/lava-tour";
 import { AGENT as SANDY } from "@/lib/video/yasuke-tour";
+import { AGENT as CHERYL } from "@/lib/video/cabana-tour";
 
 export const runtime = "nodejs";
 
-const AGENTS = { cpe: PEARL, lava: JANET, yasuke: SANDY } as const;
+const AGENTS = { cpe: PEARL, lava: JANET, yasuke: SANDY, cabana: CHERYL } as const;
 
 /**
  * One-use Live token for recording a narrated video tour (/video/cpe, /video/lava) on LOCALHOST,
