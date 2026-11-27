@@ -15,6 +15,14 @@ import os from "node:os";
 
 const SITE = "http://localhost:3410";
 const LIVE = "https://www.sca-za.co.za";
+// SCA Properties (same company) for the office screens and the installable app. Started WITHOUT its live keys
+// (launch config "sca-properties-video") on sample data from scap-demo-data.mjs; demo office login from its seed file.
+const SCAP = "http://localhost:3231";
+const SCAP_LOGIN = `(async () => {
+  const set = (el, v) => { const d = Object.getOwnPropertyDescriptor(el.__proto__, 'value'); d.set.call(el, v); el.dispatchEvent(new Event('input', { bubbles: true })); };
+  set(document.querySelector('#portal-email'), 'office@sca-demo.test'); set(document.querySelector('#portal-password'), 'demo-office-2026');
+  document.querySelector('form.lead-form button[type=submit], form button[type=submit]').click();
+  await new Promise(r => setTimeout(r, 4000)); return location.pathname.startsWith('/portal/login') ? 'login failed' : 'ok'; })()`;
 const OUT = path.resolve("public/video/scaza");
 const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const PORT = 9338;
@@ -67,6 +75,14 @@ const SCREENS = [
   { id: "video", url: `${SITE}/review`, maxH: 2200, from: "#video-subject", fromOffset: 420,
     act: [clickText("/video/i")] },
   { id: "siteinfo", url: `${SITE}/site-info`, maxH: 2600 },
+  { id: "services", url: `${SITE}/services`, maxH: 2600 },
+
+  // The office screen, reports and the installable app: SCA Properties, sample data
+
+  { id: "scap-login", url: `${SCAP}/portal/login`, maxH: 1400, act: [SCAP_LOGIN] },
+  { id: "stats", url: `${SCAP}/portal/stats`, maxH: 3200 },
+  { id: "email", url: `${SCAP}/api/stats/report?preview=1`, maxH: 3000 },
+  { id: "enquiries", url: `${SCAP}/portal/enquiries`, maxH: 2400 },
 ];
 
 mkdirSync(OUT, { recursive: true });

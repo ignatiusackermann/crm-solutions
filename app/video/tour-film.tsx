@@ -306,8 +306,10 @@ export function Card({ id, part, dark, children }: { id: string; part: number; d
 }
 
 /** A client-site screenshot that glides like a screen recording. `private` adds the "details blurred" note. */
-export function Screen({ id, part, chapters, src, size, label, private: priv }: {
+export function Screen({ id, part, chapters, src, size, label, private: priv, note }: {
   id: string; part: number; chapters: TourChapter[]; src: string; size: { w: number; h: number }; label: string; private?: boolean;
+  /** A small badge in place of "details blurred", e.g. "Sample data". */
+  note?: string;
 }) {
   return (
     <section id={`tour-${id}`} data-scene className="vf-scene vf-shot">
@@ -316,7 +318,7 @@ export function Screen({ id, part, chapters, src, size, label, private: priv }: 
         <span className="vf-chapter">{chapters[part - 1].title}</span>
         <span className="vf-label">{label}</span>
       </div>
-      {priv && <span className="vf-private">Customer details blurred</span>}
+      {(priv || note) && <span className="vf-private">{note ?? "Customer details blurred"}</span>}
       <div className="vf-screen">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} width={size.w} height={size.h} alt="" />
