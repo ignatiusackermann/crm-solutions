@@ -306,13 +306,15 @@ export function Card({ id, part, dark, children }: { id: string; part: number; d
 }
 
 /** A client-site screenshot that glides like a screen recording. `private` adds the "details blurred" note. */
-export function Screen({ id, part, chapters, src, size, label, private: priv, note }: {
+export function Screen({ id, part, chapters, src, size, label, private: priv, note, wide }: {
   id: string; part: number; chapters: TourChapter[]; src: string; size: { w: number; h: number }; label: string; private?: boolean;
   /** A small badge in place of "details blurred", e.g. "Sample data". */
   note?: string;
+  /** A desktop screenshot shown zoomed in from its left edge, so its text reads on a phone. */
+  wide?: boolean;
 }) {
   return (
-    <section id={`tour-${id}`} data-scene className="vf-scene vf-shot">
+    <section id={`tour-${id}`} data-scene className={`vf-scene vf-shot${wide ? " vf-shot--wide" : ""}`}>
       <div className="vf-top">
         <span className="vf-part">{part}/4</span>
         <span className="vf-chapter">{chapters[part - 1].title}</span>

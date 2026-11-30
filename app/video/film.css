@@ -82,3 +82,6 @@ nextjs-portal { display: none !important; }
 .vf-hero__body { position: relative; z-index: 1; display: grid; gap: 16px; }
 .vf-hero .vf-part--card { z-index: 1; color: var(--copper-bright); }
 .vf-hero .vf-kicker { color: var(--copper-bright); }
+
+/* Desktop screenshots (video 08 CRM screens): zoomed in from the left so the text reads on a phone. */
+.vf-shot--wide .vf-screen img { width: 172%; max-width: none; }

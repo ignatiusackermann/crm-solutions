@@ -1,0 +1,67 @@
+{
+  "crm-dashboard": {
+    "w": 960,
+    "h": 772,
+    "ext": "webp"
+  },
+  "crm-dialler": {
+    "w": 960,
+    "h": 625,
+    "ext": "webp"
+  },
+  "crm-growth": {
+    "w": 960,
+    "h": 891,
+    "ext": "webp"
+  },
+  "crm-lead": {
+    "w": 960,
+    "h": 788,
+    "ext": "webp"
+  },
+  "crm-leads": {
+    "w": 960,
+    "h": 1935,
+    "ext": "webp"
+  },
+  "crm-pipeline": {
+    "w": 960,
+    "h": 1231,
+    "ext": "webp"
+  },
+  "how-it-works": {
+    "w": 960,
+    "h": 1494,
+    "ext": "webp"
+  },
+  "m-home": {
+    "w": 780,
+    "h": 3714,
+    "ext": "webp"
+  },
+  "m-member-emma": {
+    "w": 780,
+    "h": 3714,
+    "ext": "webp"
+  },
+  "m-qualify": {
+    "w": 780,
+    "h": 3714,
+    "ext": "webp"
+  },
+  "m-upload": {
+    "w": 780,
+    "h": 3714,
+    "ext": "webp"
+  },
+  "report": {
+    "w": 1080,
+    "h": 3914,
+    "ext": "jpg"
+  },
+  "stories": {
+    "w": 960,
+    "h": 2600,
+    "ext": "webp"
+  }
+}
