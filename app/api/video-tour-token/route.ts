@@ -6,10 +6,11 @@ import { AGENT as SANDY } from "@/lib/video/yasuke-tour";
 import { AGENT as SANDY_SCA } from "@/lib/video/scaza-tour";
 import { AGENT as CHERYL } from "@/lib/video/cabana-tour";
 import { AGENT as SANDY_DRB } from "@/lib/video/drb-tour";
+import { AGENT as NIKI } from "@/lib/video/star-tour";
 
 export const runtime = "nodejs";
 
-const AGENTS = { cpe: PEARL, lava: JANET, yasuke: SANDY, cabana: CHERYL, scaza: SANDY_SCA, drb: SANDY_DRB } as const;
+const AGENTS = { cpe: PEARL, lava: JANET, yasuke: SANDY, cabana: CHERYL, scaza: SANDY_SCA, drb: SANDY_DRB, star: NIKI } as const;
 
 /**
  * One-use Live token for recording a narrated video tour (/video/cpe, /video/lava) on LOCALHOST,

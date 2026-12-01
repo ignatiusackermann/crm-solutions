@@ -1,0 +1,67 @@
+{
+  "home": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "niki": {
+    "w": 540,
+    "h": 960,
+    "ext": "jpg"
+  },
+  "doctor": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "treatments": {
+    "w": 540,
+    "h": 2600,
+    "ext": "jpg"
+  },
+  "antiwrinkle": {
+    "w": 540,
+    "h": 2600,
+    "ext": "jpg"
+  },
+  "weightloss": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "assessment": {
+    "w": 540,
+    "h": 2200,
+    "ext": "jpg"
+  },
+  "book": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "shop": {
+    "w": 540,
+    "h": 2600,
+    "ext": "jpg"
+  },
+  "vouchers": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "rewards": {
+    "w": 540,
+    "h": 2400,
+    "ext": "jpg"
+  },
+  "review": {
+    "w": 540,
+    "h": 2200,
+    "ext": "jpg"
+  },
+  "report": {
+    "w": 1080,
+    "h": 3914,
+    "ext": "jpg"
+  }
+}
