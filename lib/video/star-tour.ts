@@ -53,7 +53,7 @@ export const TOUR: TourLine[] = [
   // Part 4: reviews, one system, the clinic's own site, then the standard CRM Solutions close
   { chapter: 4, section: "s4-review", pan: 0.2, words: "So your website collects reviews, and nothing goes live until you approve it." },
   { section: "s4-one", words: "The voice that answers, the bookings, the shop, the CRM and the reviews are one system, built for your clinic. Not tools stitched together." },
-  { section: "s4-end", words: "Experience the Star Aesthetic Centre website for yourself at w w w dot star aesthetic dot co dot za.",
+  { section: "s4-end", words: "Experience the Star Aesthetic Centre website for yourself at w w w dot star aesthetic dot c o dot z a.",
     caption: "Experience the Star Aesthetic Centre website for yourself at www.staraesthetic.co.za" },
   { section: "s4-cta", words: "That's what CRM Solutions builds. Picture your clinic going into twenty twenty-seven with all these features at your fingertips.",
     caption: "That's what CRM Solutions builds. Picture your clinic going into 2027 with all these features at your fingertips." },
