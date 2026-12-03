@@ -6,7 +6,7 @@ export type Guide = {
   slug: string;
   name: string;
   line: string;
-  // Case studies (and ready-to-launch platforms) that belong to this industry.
+  // Case studies that belong to this industry.
   workSlugs: string[];
 };
 
@@ -21,7 +21,7 @@ export const GUIDES: Guide[] = [
     slug: "medical-health",
     name: "Medical & Health",
     line: "Patients now arrive informed. AI scribes, Claude for Healthcare and AI-informed patients, within POPIA and the HPCSA rules.",
-    workSlugs: ["star-aesthetic", "aestheticbiz"],
+    workSlugs: ["star-aesthetic"],
   },
   {
     slug: "property-management",
@@ -57,7 +57,7 @@ export const GUIDES: Guide[] = [
     slug: "debt-counselling",
     name: "Debt Counselling",
     line: "People in debt look for help at 2 a.m. Record household debt, rising rates and a first conversation without shame.",
-    workSlugs: ["debtreliefbiz"],
+    workSlugs: [],
   },
 ];
 

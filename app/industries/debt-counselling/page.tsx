@@ -100,12 +100,7 @@ const industry: Industry = {
     { q: "Can clients see their own progress?", why: "Debt review lasts years. Clients who can see balances falling are far less likely to drop out." },
     { q: "How do you use AI with clients’ financial data?", why: "To listen, summarise and remind, with a person deciding. Data stays private under POPIA and is never used to train anyone’s model." },
   ],
-  relatedSlugs: ["debtreliefbiz"],
-  extraLink: {
-    href: "/for-debt-counsellors",
-    label: "The debt counselling website that answers at 2 a.m.",
-    body: "See the complete practice platform: the website, Sandy the voice assistant, the client portal and the CRM, ready to launch under your own name and NCR number.",
-  },
+  relatedSlugs: [],
   faq: [
     { q: "Who can offer debt counselling in South Africa?", a: "Only debt counsellors registered with the National Credit Regulator. Their registration number should be visible on their website and documents." },
     { q: "What happens when someone applies for debt review?", a: "The debt counsellor notifies credit providers and credit bureaus, the consumer’s profile is flagged, and they cannot take new credit until the restructured debt is paid and a clearance certificate is issued." },

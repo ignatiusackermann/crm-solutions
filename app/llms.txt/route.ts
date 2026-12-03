@@ -1,5 +1,6 @@
 import { GUIDES } from "../industries/guides";
 import { insights } from "../insights/insights";
+import { packages } from "../packages/packages";
 import { portfolio } from "../work/portfolio";
 
 // A plain summary for AI assistants, built from the same lists as the pages.
@@ -16,11 +17,12 @@ export function GET() {
     `- [Book a Discovery Call](${SITE}/book-discovery-call)`,
     `- [Revenue Platform](${SITE}/revenue-platform)`,
     `- [About Ignatius Ackermann](${SITE}/ignatius-ackermann)`,
-    `- [For car repair shops](${SITE}/for-repair-shops)`,
-    `- [For debt counsellors](${SITE}/for-debt-counsellors)`,
     `- [For accounting practices](${SITE}/for-accounting-practices)`,
     "",
-    "## Work",
+    "## Packages",
+    ...packages.map((p) => `- [${p.name}](${new URL(p.href, SITE)}): ${p.audience}. ${p.statement}`),
+    "",
+    "## Client work",
     ...portfolio.map((p) => `- [${p.name}](${SITE}/work/${p.slug}): ${p.category}. ${p.statement}`),
     "",
     "## Industry guides",

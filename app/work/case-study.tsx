@@ -60,6 +60,7 @@ function CaseHeader({ tone }: { tone: CaseStudy["heroTone"] }) {
       <nav className="desktop-nav" aria-label="Main navigation">
         <Link href="/revenue-platform">Revenue Platform</Link>
         <Link href="/industries">Industries</Link>
+        <Link href="/packages">Packages</Link>
         <Link href="/work">Work</Link>
         <Link href="/contact">Contact</Link>
         <Link href="/#about">About</Link>
@@ -90,6 +91,7 @@ function CaseHeader({ tone }: { tone: CaseStudy["heroTone"] }) {
         <summary aria-label="Open navigation">Menu</summary>
         <nav aria-label="Mobile navigation">
           <Link href="/">Home</Link>
+          <Link href="/packages">Packages</Link>
           <Link href="/work">Work</Link>
           <Link href="/industries">Industry guides</Link>
           <Link href="/contact">Contact</Link>

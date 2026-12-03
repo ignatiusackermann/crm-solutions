@@ -165,6 +165,8 @@ SELECTED WORK
 - Never claim unverified revenue improvements. Describe the systems and verified launch evidence only.
 
 INDUSTRY PAGES
+- Packages: /packages — four packages we sell: DebtReliefBiz, AestheticBiz (USA), Auto Repair Shop and BizAccelerator. These are our products, not client work.
+- Any established business: /for-growing-businesses — BizAccelerator, the general package.
 - Car repair shops: /for-repair-shops — websites for repair shops: booking, quotes, voice assistant, reviews and CRM.
 - Accounting practices: /for-accounting-practices — the client replacement calculator: how many new clients a practice must win each year just to stay the same size.
 - Debt counselling practices: /for-debt-counsellors — DebtReliefBiz: a ready-to-trade website with an AI voice assistant, a client portal and a CRM that connects to their dialler. Screenshots open the live demo.

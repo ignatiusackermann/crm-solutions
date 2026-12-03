@@ -89,6 +89,7 @@ export function StandardHeader({
       <nav className="desktop-nav" aria-label="Main navigation">
         <Link href="/revenue-platform">Revenue Platform</Link>
         <IndustriesMenu />
+        <Link href="/packages">Packages</Link>
         <Link href="/work">Work</Link>
         <Link href="/insights">Insights</Link>
         <Link href="/contact" className={current === "contact" ? "nav-current" : undefined}>
@@ -110,6 +111,7 @@ export function StandardHeader({
           <Link href="/">Home</Link>
           <Link href="/revenue-platform">Revenue Platform</Link>
           <MobileIndustryLinks />
+          <Link href="/packages">Packages</Link>
           <Link href="/work">Work</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/client/login">Client login</Link>
@@ -181,12 +183,14 @@ export function SiteFooter() {
           <Link href="/for-debt-counsellors">Debt counselling practices</Link>
           <Link href="/for-repair-shops">Car repair shops</Link>
           <Link href="/value-of-a-returning-guest">Guest houses &amp; hospitality</Link>
+          <Link href="/for-growing-businesses">Any established business</Link>
           <Link href="/value-of-returning-customer">Established local businesses</Link>
         </nav>
         <nav className="footer-column" aria-label="Explore">
           <strong>Explore</strong>
           <Link href="/revenue-platform">Revenue Platform</Link>
           <Link href="/revenue-leak-audit">Revenue Leak Audit</Link>
+          <Link href="/packages">Packages</Link>
           <Link href="/work">Selected Work</Link>
           <Link href="/industries">Industry Guides</Link>
           <Link href="/insights">Insights</Link>

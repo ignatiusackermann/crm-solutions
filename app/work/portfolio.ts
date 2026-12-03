@@ -130,36 +130,6 @@ export const portfolio: PortfolioEntry[] = [
   },
 ];
 
-// Platforms built by CRM Solutions with no owner yet, ready to launch under a
-// buyer's own name. Shown apart from the client work so they are never
-// mistaken for a client project.
-export const readyToLaunch: PortfolioEntry[] = [
-  {
-    slug: "debtreliefbiz",
-    name: "DebtReliefBiz",
-    category: "Debt Counselling",
-    statement:
-      "A debt counselling practice that answers worried callers at 2 a.m., ready to launch under a registered counsellor’s own name.",
-    themes: ["Ready to launch", "Sandy answers 24/7", "Client portal & CRM"],
-    tone: "drb",
-    screenshot: "/portfolio/debtreliefbiz-desktop.jpg",
-    host: "debtreliefbiz.co.za",
-    href: "/for-debt-counsellors",
-  },
-  {
-    slug: "aestheticbiz",
-    name: "AestheticBiz",
-    category: "Medical Spa (USA)",
-    statement:
-      "A medical spa that books, sells skincare and rewards loyalty on its own brand, ready to launch for a US practice in 90 days.",
-    themes: ["Ready to launch", "Booking & retail", "Voice guide"],
-    tone: "ab",
-    screenshot: "/portfolio/aestheticbiz-desktop.jpg",
-    host: "www.aestheticbiz.site",
-    href: "https://www.aestheticbiz.site/",
-  },
-];
-
 // Finished builds the client has not launched yet. Each shows only when
 // `approved` is true, so a client never sees their site here before saying yes.
 export const launchingSoon: (PortfolioEntry & { approved: boolean })[] = [

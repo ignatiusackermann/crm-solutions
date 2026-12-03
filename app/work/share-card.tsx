@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { portfolio, readyToLaunch } from "./portfolio";
+import { portfolio } from "./portfolio";
 
 // The 1200×630 card WhatsApp, LinkedIn and Facebook show when a case study is
 // shared: category, client name and the card line on the left, the real site
@@ -16,7 +16,7 @@ const NAVY = "#0f1b2d";
 const ACCENT = "#e0703a";
 
 export async function workShareCard(slug: string) {
-  const item = [...portfolio, ...readyToLaunch].find((p) => p.slug === slug);
+  const item = portfolio.find((p) => p.slug === slug);
   if (!item) throw new Error(`No portfolio entry for ${slug}`);
   const file = await readFile(path.join(process.cwd(), "public", item.screenshot));
   const shot = `data:image/jpeg;base64,${file.toString("base64")}`;

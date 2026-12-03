@@ -173,6 +173,7 @@ export default function Home() {
         <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="/revenue-platform">Revenue Platform</Link>
           <IndustriesMenu />
+          <Link href="/packages">Packages</Link>
           <Link href="/work">Work</Link>
           <a href="#insights">Insights</a>
           <Link href="/contact">Contact</Link>
@@ -191,6 +192,7 @@ export default function Home() {
           <nav aria-label="Mobile navigation">
             <Link href="/revenue-platform">Revenue Platform</Link>
             <MobileIndustryLinks />
+            <Link href="/packages">Packages</Link>
             <Link href="/work">Work</Link>
             <Link href="/contact">Contact</Link>
             <Link href="/client/login">Client login</Link>
