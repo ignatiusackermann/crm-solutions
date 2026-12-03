@@ -67,3 +67,6 @@ public/video/lava/office.jpg
 public/video/lava/orders.jpg
 public/video/lava/chats.jpg
 public/video/lava/customers.jpg
+
+# local test visits
+/.data/

@@ -38,6 +38,7 @@ export default function CookiePolicyPage() {
               <li><strong>Analytics.</strong> Optional measurement that may help CRM Solutions understand visits, journeys and page performance. It is disabled until you consent.</li>
               <li><strong>Preferences.</strong> Optional storage that may remember non-essential interface choices. It is disabled until you consent.</li>
             </ul>
+            <p>The website also counts its own visits without cookies and without storing your IP address. See the <a href="/privacy-policy">Privacy Policy</a>.</p>
             <p>CRM Solutions does not currently use the consent control to authorise advertising cookies or the sale of personal information.</p>
           </section>
           <section id="voice">
