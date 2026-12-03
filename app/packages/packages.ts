@@ -28,12 +28,12 @@ export const packages: Package[] = [
   {
     slug: "aestheticbiz",
     name: "AestheticBiz",
-    audience: "Medical spas · USA",
-    statement: "A medical spa website that takes bookings, sells skincare and rewards loyal clients.",
+    audience: "Aesthetic clinics and medical spas",
+    statement: "A clinic website that takes bookings, sells skincare and rewards loyal clients.",
     includes: ["Online booking", "Skincare shop", "Voice guide"],
     screenshot: "/portfolio/aestheticbiz-desktop.jpg",
-    href: "https://www.aestheticbiz.site/",
-    linkLabel: "Visit AestheticBiz",
+    href: "/for-aesthetic-clinics",
+    linkLabel: "See the aesthetic clinic package",
     industry: "medical-health",
   },
   {

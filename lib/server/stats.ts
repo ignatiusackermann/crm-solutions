@@ -177,7 +177,7 @@ export type Report = {
 const PAGE_LABEL: Record<string, string> = {
   "/": "Home", "/work": "Our work", "/packages": "Packages", "/book-discovery-call": "Book a Discovery Call",
   "/contact": "Contact", "/revenue-platform": "Revenue platform", "/revenue-leak-audit": "Revenue Leak Audit",
-  "/for-debt-counsellors": "For debt counsellors", "/for-repair-shops": "For repair shops",
+  "/for-debt-counsellors": "For debt counsellors", "/for-aesthetic-clinics": "For aesthetic clinics", "/for-repair-shops": "For repair shops",
   "/for-growing-businesses": "For growing businesses", "/for-accounting-practices": "For accounting practices",
   "/payment-options": "Payment options", "/insights": "Insights", "/testimonials": "Testimonials",
   "/ignatius-ackermann": "Ignatius Ackermann",

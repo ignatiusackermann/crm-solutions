@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { DiscoveryCallSection, SiteFooter } from "../site-components";
 import { guideForWork } from "../industries/guides";
 import { portfolio, type PortfolioTone } from "./portfolio";
@@ -160,6 +161,7 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
       <CaseHeader tone={study.heroTone} />
 
       <section className={`case-hero case-hero-${study.heroTone}`}>
+        <Breadcrumbs />
         <div className="section-shell case-hero-grid">
           <div className="case-hero-copy">
             <p className="eyebrow eyebrow-light">{study.category}</p>

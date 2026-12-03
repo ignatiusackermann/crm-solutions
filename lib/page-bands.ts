@@ -16,6 +16,7 @@ const NAMED: Record<string, string> = {
   "/testimonials": "Client Testimonials",
   "/for-accounting-practices": "Accounting Practices",
   "/for-debt-counsellors": "Debt Counsellors",
+  "/for-aesthetic-clinics": "Aesthetic Clinics",
   "/for-repair-shops": "Car Repair Shops",
   "/for-growing-businesses": "BizAccelerator",
   "/value-of-returning-customer": "Returning Customer Calculator",

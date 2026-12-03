@@ -51,7 +51,7 @@ export function Preview({
   );
 }
 
-export function SideNav({ items }: { items: { id: string; label: string }[] }) {
+export function SideNav({ items, title = "DebtReliefBiz" }: { items: { id: string; label: string }[]; title?: string }) {
   const [active, setActive] = useState(items[0]?.id);
 
   useEffect(() => {
@@ -68,7 +68,7 @@ export function SideNav({ items }: { items: { id: string; label: string }[] }) {
 
   return (
     <nav aria-label="On this page" className="drb-sidenav">
-      <strong>DebtReliefBiz</strong>
+      <strong>{title}</strong>
       <ul>
         {items.map((item) => (
           <li key={item.id}>

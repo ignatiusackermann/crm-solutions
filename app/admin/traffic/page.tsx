@@ -18,7 +18,7 @@ const PERIODS = [3, 7, 30, 90] as const;
 
 /** The pages that do the selling. */
 const PRIMARY = [
-  "/", "/work", "/packages", "/for-debt-counsellors", "/for-repair-shops", "/for-growing-businesses",
+  "/", "/work", "/packages", "/for-debt-counsellors", "/for-aesthetic-clinics", "/for-repair-shops", "/for-growing-businesses",
   "/for-accounting-practices", "/revenue-platform", "/revenue-leak-audit", "/insights", "/book-discovery-call", "/contact",
 ];
 

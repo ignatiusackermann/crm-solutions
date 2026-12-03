@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/for-accounting-practices",
     "/for-debt-counsellors",
     "/packages",
+    "/for-aesthetic-clinics",
     "/for-repair-shops",
     "/for-growing-businesses",
     "/insights",

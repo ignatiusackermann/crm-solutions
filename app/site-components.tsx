@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GUIDES } from "./industries/guides";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PageBands } from "@/components/growth/page-bands";
 import { CookieSettingsButton } from "./cookie-consent";
 
@@ -78,6 +79,7 @@ export function StandardHeader({
   current?: "platform" | "work" | "contact" | "book";
 }) {
   return (
+    <>
     <header className="site-header">
       <Link className="wordmark" href="/" aria-label="CRM Solutions home">
         <img
@@ -122,6 +124,8 @@ export function StandardHeader({
         </nav>
       </details>
     </header>
+    <Breadcrumbs />
+    </>
   );
 }
 
@@ -184,6 +188,7 @@ export function SiteFooter() {
           <strong>Who we work with</strong>
           <Link href="/for-accounting-practices">Accounting practices</Link>
           <Link href="/for-debt-counsellors">Debt counselling practices</Link>
+          <Link href="/for-aesthetic-clinics">Aesthetic clinics</Link>
           <Link href="/for-repair-shops">Car repair shops</Link>
           <Link href="/value-of-a-returning-guest">Guest houses &amp; hospitality</Link>
           <Link href="/for-growing-businesses">Any established business</Link>

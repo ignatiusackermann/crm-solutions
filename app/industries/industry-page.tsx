@@ -108,13 +108,6 @@ export function IndustryPage({ industry }: { industry: Industry }) {
           acceptedAnswer: { "@type": "Answer", text: f.a },
         })),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Industries", item: `${SITE}/industries` },
-          { "@type": "ListItem", position: 2, name: industry.name, item: url },
-        ],
-      },
     ],
   };
 

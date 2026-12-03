@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { breadcrumbSchema, JsonLd, serviceSchema } from "@/lib/json-ld";
+import { JsonLd, serviceSchema } from "@/lib/json-ld";
 import { DiscoveryCallSection, SiteFooter, StandardHeader } from "../site-components";
 
 export const metadata: Metadata = {
@@ -184,13 +184,6 @@ export default function RevenuePlatformPage() {
       <JsonLd
         data={[
           serviceSchema(),
-          breadcrumbSchema([
-            { name: "Home", url: "https://www.crmsolutions.app/" },
-            {
-              name: "Revenue Platform",
-              url: "https://www.crmsolutions.app/revenue-platform",
-            },
-          ]),
         ]}
       />
       <StandardHeader current="platform" />

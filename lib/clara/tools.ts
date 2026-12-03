@@ -24,6 +24,7 @@ export const CLARA_ROUTES = {
   storvac: "/work/storvac",
   discovery: "/book-discovery-call",
   packages: "/packages",
+  aestheticClinics: "/for-aesthetic-clinics",
   repairShops: "/for-repair-shops",
   growingBusinesses: "/for-growing-businesses",
   accountants: "/for-accounting-practices",
