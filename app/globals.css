@@ -4584,3 +4584,6 @@ a:focus-visible .drb-shot img {
   .share-band-inner { padding: 30px 22px; }
   .tm-form, .tm-video { padding: 26px 20px; }
 }
+
+/* Work pages have a white menu, so their header stays dark when scrolled. */
+html.is-scrolled .site-header.case-header { background: var(--midnight); }
