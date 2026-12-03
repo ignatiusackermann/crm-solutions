@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GUIDES } from "./industries/guides";
+import { PageBands } from "@/components/growth/page-bands";
 import { CookieSettingsButton } from "./cookie-consent";
 
 function Arrow() {
@@ -126,6 +127,8 @@ export function StandardHeader({
 
 export function SiteFooter() {
   return (
+    <>
+    <PageBands />
     <footer className="site-footer">
       <div className="site-footer-inner section-shell">
         <div className="footer-identity">
@@ -199,6 +202,7 @@ export function SiteFooter() {
         <nav className="footer-column" aria-label="Working together">
           <strong>Working together</strong>
           <Link href="/ignatius-ackermann">About Ignatius</Link>
+          <Link href="/testimonials">Testimonials</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/payment-options">Payment Options</Link>
           <Link href="/client/login">Client Login</Link>
@@ -217,6 +221,7 @@ export function SiteFooter() {
         <span>Business growth systems · Durban, South Africa</span>
       </div>
     </footer>
+    </>
   );
 }
 

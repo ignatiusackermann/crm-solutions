@@ -8,6 +8,7 @@ const NAV = [
   { href: "/admin/audits", label: "Audit Results", num: "04", active: "audits" },
   { href: "/admin/payments", label: "Payment Generator", num: "05", active: "payments" },
   { href: "/admin/traffic", label: "Website Traffic", num: "06", active: "traffic" },
+  { href: "/admin/testimonials", label: "Testimonials", num: "07", active: "testimonials" },
 ] as const;
 
 export type AdminNavActive = (typeof NAV)[number]["active"];
