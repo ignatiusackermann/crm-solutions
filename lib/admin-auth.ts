@@ -90,11 +90,6 @@ export async function requireAdminUser(returnTo = "/admin/payments") {
 }
 
 export async function isAdminRequest(request: Request) {
-  const headerEmail = request.headers.get("x-admin-email");
-  if (headerEmail && headerEmail.toLowerCase() === adminEmail()) {
-    return true;
-  }
-
   const cookieHeader = request.headers.get("cookie") || "";
   const match = cookieHeader
     .split(";")
