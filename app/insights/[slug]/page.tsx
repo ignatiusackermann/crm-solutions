@@ -47,7 +47,7 @@ export default async function InsightPage({ params }: { params: Params }) {
           }),
           breadcrumbSchema([
             { name: "Home", url: "https://www.crmsolutions.app/" },
-            { name: "Insights", url: "https://www.crmsolutions.app/#insights" },
+            { name: "Insights", url: "https://www.crmsolutions.app/insights" },
             { name: insight.question, url },
           ]),
         ]}

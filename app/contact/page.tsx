@@ -4,7 +4,7 @@ import { DiscoveryCallSection, SiteFooter, StandardHeader } from "../site-compon
 import ContactForm from "./contact-form";
 
 export const metadata: Metadata = {
-  title: "Contact | CRM Solutions",
+  title: "Contact CRM Solutions, Durban | CRM Solutions",
   description:
     "Contact Ignatius Ackermann at CRM Solutions about a Revenue Platform, Discovery Call or commercial constraint.",
 };

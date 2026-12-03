@@ -2,7 +2,7 @@
 // "more work" links on each case study all read this list, so a new site is
 // added here once and then given its own page in app/work/<slug>/page.tsx.
 
-export type PortfolioTone = "lava" | "star" | "storvac" | "shades" | "cpe" | "cabana" | "yasuke" | "sca" | "scap" | "sax" | "drb" | "ab";
+export type PortfolioTone = "lava" | "star" | "storvac" | "shades" | "cpe" | "cabana" | "yasuke" | "sca" | "scap" | "sax" | "drb" | "ab" | "sugar";
 
 export type PortfolioEntry = {
   slug: string;
@@ -157,5 +157,22 @@ export const readyToLaunch: PortfolioEntry[] = [
     screenshot: "/portfolio/aestheticbiz-desktop.jpg",
     host: "www.aestheticbiz.site",
     href: "https://www.aestheticbiz.site/",
+  },
+];
+
+// Finished builds the client has not launched yet. Each shows only when
+// `approved` is true, so a client never sees their site here before saying yes.
+export const launchingSoon: (PortfolioEntry & { approved: boolean })[] = [
+  {
+    slug: "sunshine-sugar",
+    name: "Sunshine Sugar",
+    category: "Bulk Supply & Export",
+    statement:
+      "From a brochure to a trade desk: quote baskets, credit applications and export enquiries in one place.",
+    themes: ["Bulk quotes", "Export map", "Voice assistant"],
+    tone: "sugar",
+    screenshot: "/portfolio/sunshine-sugar-desktop.jpg",
+    host: "www.sunshinesugar.co.za",
+    approved: false, // Waiting for Chris's OK (preview sent 3 Dec 2026).
   },
 ];

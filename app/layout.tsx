@@ -23,9 +23,16 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.crmsolutions.app"),
-  title: "CRM Solutions | Connected Revenue Platforms",
+  title: "Websites with a Built-in CRM, Durban | CRM Solutions",
   description:
-    "Connected revenue platforms for established businesses—bringing the website, customer journey, CRM, automation and follow-up together.",
+    "CRM Solutions in Durban builds websites with a built-in CRM, booking, voice assistants and reviews for established South African businesses.",
+  alternates: { canonical: "./" },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION }
+      : {},
+  },
   openGraph: {
     type: "website",
     locale: "en_ZA",

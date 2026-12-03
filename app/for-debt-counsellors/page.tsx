@@ -209,6 +209,23 @@ export default function ForDebtCounsellorsPage() {
         </div>
       </section>
 
+      <section className="drb-film-section section-shell">
+        <p className="eyebrow">Watch: three minutes</p>
+        <h2>What your practice’s website could do.</h2>
+        <video
+          className="drb-film"
+          controls
+          playsInline
+          preload="none"
+          poster="/video/films/debt-counsellors.jpg"
+          width={540}
+          height={960}
+          aria-label="Sandy shows what a debt counselling practice’s website could do. Captions are on screen."
+        >
+          <source src="/video/films/debt-counsellors.mp4" type="video/mp4" />
+        </video>
+      </section>
+
       <div className="drb-body section-shell">
         <aside>
           <SideNav items={NAV} />

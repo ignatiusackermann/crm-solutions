@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/value-of-a-returning-guest",
     "/for-accounting-practices",
     "/for-debt-counsellors",
+    "/for-repair-shops",
+    "/insights",
     "/ignatius-ackermann",
     "/book-discovery-call",
     "/contact",

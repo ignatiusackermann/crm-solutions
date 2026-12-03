@@ -65,7 +65,7 @@ export default function ContactThankYouPage() {
               Short articles on traffic, journeys and connected revenue systems — written for
               owners who want clarity, not marketing noise.
             </p>
-            <Link className="text-link" href="/#insights">
+            <Link className="text-link" href="/insights">
               Browse insights <Arrow />
             </Link>
           </article>

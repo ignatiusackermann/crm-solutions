@@ -90,7 +90,7 @@ export function StandardHeader({
         <Link href="/revenue-platform">Revenue Platform</Link>
         <IndustriesMenu />
         <Link href="/work">Work</Link>
-        <Link href="/#insights">Insights</Link>
+        <Link href="/insights">Insights</Link>
         <Link href="/contact" className={current === "contact" ? "nav-current" : undefined}>
           Contact
         </Link>
@@ -179,6 +179,7 @@ export function SiteFooter() {
           <strong>Who we work with</strong>
           <Link href="/for-accounting-practices">Accounting practices</Link>
           <Link href="/for-debt-counsellors">Debt counselling practices</Link>
+          <Link href="/for-repair-shops">Car repair shops</Link>
           <Link href="/value-of-a-returning-guest">Guest houses &amp; hospitality</Link>
           <Link href="/value-of-returning-customer">Established local businesses</Link>
         </nav>
@@ -188,6 +189,7 @@ export function SiteFooter() {
           <Link href="/revenue-leak-audit">Revenue Leak Audit</Link>
           <Link href="/work">Selected Work</Link>
           <Link href="/industries">Industry Guides</Link>
+          <Link href="/insights">Insights</Link>
           <Link href="/book-discovery-call">Book a Discovery Call</Link>
         </nav>
         <nav className="footer-column" aria-label="Working together">

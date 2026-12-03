@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DiscoveryCallSection, SiteFooter, StandardHeader } from "../site-components";
-import { portfolio, readyToLaunch } from "./portfolio";
+import { launchingSoon, portfolio, readyToLaunch } from "./portfolio";
 
-const title = "Work | CRM Solutions";
+const title = "Our Work: Ten Live Websites | CRM Solutions";
 const description =
-  "Ten live platforms built by CRM Solutions: online shops, booking engines, quoting systems, an accounting practice, a managing agent, a wedding musician and a holiday membership. Each has its own page on what it does and the challenges behind it.";
+  "Ten live websites built by CRM Solutions in Durban: online shops, booking engines, quoting systems and more. See what each one does and how.";
 
 export const metadata: Metadata = {
   title,
@@ -34,6 +34,8 @@ const shared = [
   { value: "3", label: "Are online shops with card payment" },
   { value: "6", label: "Take bookings on the site itself" },
 ];
+
+const approvedSoon = launchingSoon.filter((item) => item.approved);
 
 const listSchema = {
   "@context": "https://schema.org",
@@ -131,6 +133,48 @@ export default function WorkPage() {
           </div>
         </div>
       </section>
+
+      {approvedSoon.length > 0 ? (
+        <section className="work-section work-index-list work-ready" aria-labelledby="soon-title">
+          <div className="section-shell">
+            <p className="eyebrow">Launching soon</p>
+            <h2 id="soon-title" className="work-ready-title">
+              Built, and about to go live<span>.</span>
+            </h2>
+            <div className="project-list">
+              {approvedSoon.map((project) => (
+                <article className="project" key={project.slug}>
+                  <div className={`project-visual project-visual-real ${project.tone}`}>
+                    <div className="project-browser project-browser-real">
+                      <div className="browser-bar">
+                        <i />
+                        <i />
+                        <i />
+                        <span>{project.host}</span>
+                      </div>
+                      <div className="screenshot-window">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={project.screenshot} alt={`The new ${project.name} website`} loading="lazy" />
+                      </div>
+                    </div>
+                    <span className="visual-label">Launching soon</span>
+                  </div>
+                  <div className="project-copy">
+                    <span className="project-number">Launching soon / {project.category}</span>
+                    <h2>{project.name}</h2>
+                    <p>{project.statement}</p>
+                    <ul>
+                      {project.themes.map((theme) => (
+                        <li key={theme}>{theme}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="work-section work-index-list work-ready" aria-labelledby="ready-title">
         <div className="section-shell">

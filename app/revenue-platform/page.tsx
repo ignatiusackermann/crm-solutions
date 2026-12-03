@@ -4,7 +4,7 @@ import { breadcrumbSchema, JsonLd, serviceSchema } from "@/lib/json-ld";
 import { DiscoveryCallSection, SiteFooter, StandardHeader } from "../site-components";
 
 export const metadata: Metadata = {
-  title: "Revenue Platform | CRM Solutions",
+  title: "Revenue Platform: Website and CRM in One | CRM Solutions",
   description:
     "A connected revenue system that joins website, customer journey, CRM, follow-up and retention—so attention becomes revenue and customers stay valuable.",
 };
