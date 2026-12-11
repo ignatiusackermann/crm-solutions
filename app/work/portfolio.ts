@@ -2,7 +2,7 @@
 // "more work" links on each case study all read this list, so a new site is
 // added here once and then given its own page in app/work/<slug>/page.tsx.
 
-export type PortfolioTone = "lava" | "star" | "storvac" | "shades" | "cpe" | "cabana" | "yasuke" | "sca" | "scap" | "sax" | "drb" | "ab" | "sugar";
+export type PortfolioTone = "lava" | "star" | "storvac" | "shades" | "cpe" | "cabana" | "yasuke" | "sca" | "scap" | "sax" | "drb" | "ab" | "sugar" | "pools";
 
 export type PortfolioEntry = {
   slug: string;
@@ -18,6 +18,17 @@ export type PortfolioEntry = {
 };
 
 export const portfolio: PortfolioEntry[] = [
+  {
+    slug: "pool-sparkle-specialists",
+    name: "Pool Sparkle Specialists",
+    category: "Pool Care & Construction",
+    statement:
+      "Pool owners on the North Coast now book the visit, get the quote and ask the questions without waiting for a call back.",
+    themes: ["Site-visit booking", "Quote basket", "Voice assistant"],
+    tone: "pools",
+    screenshot: "/portfolio/pool-sparkle-desktop.jpg",
+    host: "www.poolss.co.za",
+  },
   {
     slug: "sca-za",
     name: "South Coast Advisory",

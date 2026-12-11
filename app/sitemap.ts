@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/work/sca-za",
     "/work/sca-properties",
     "/work/saxophone-for-functions",
+    "/work/pool-sparkle-specialists",
     "/industries",
     "/industries/accounting",
     "/industries/medical-health",

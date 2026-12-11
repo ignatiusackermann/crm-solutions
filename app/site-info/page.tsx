@@ -60,6 +60,7 @@ const pages = [
   ["/work/sca-za", "Case study — South Coast Advisory"],
   ["/work/sca-properties", "Case study — SCA Properties"],
   ["/work/saxophone-for-functions", "Case study — Saxophone for Functions"],
+  ["/work/pool-sparkle-specialists", "Case study — Pool Sparkle Specialists"],
   ["/industries", "Industry guides (hub)"],
   ["/industries/accounting", "Industry guide — Accounting"],
   ["/industries/medical-health", "Industry guide — Medical & Health"],

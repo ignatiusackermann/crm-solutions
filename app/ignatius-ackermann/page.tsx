@@ -136,6 +136,7 @@ const LIVE_SITES = [
   ["la-hacienda.site", "Rustic boutique accommodation at Salt Rock, KwaZulu-Natal."],
   ["samsonenergy.co.za", "Solar installations for homes, businesses, estates and farms."],
   ["sca-za.com", "South Coast Advisory — accounting and business management, a Xero Silver Partner."],
+  ["poolss.co.za", "Pool Sparkle Specialists — pool care, pool building and construction on the KZN North Coast."],
   ["shadesobl.co.za", "Shades of Blue Lifestyles — steel fabrication, repairs, maintenance and labour support."],
   ["storvac.co.za", "StorVac Systems — vacuum sealing bags for channel sealers, delivered nationwide."],
   ["sunshinesugarsa.online", "Sugar manufacturing and distribution."],

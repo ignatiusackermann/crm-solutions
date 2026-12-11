@@ -4361,6 +4361,10 @@ a:focus-visible .drb-shot img {
 .pkg-section { padding: 40px 0 60px; } .pkg-section .vrc-proof-grid { margin-top: 36px; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 28px; }
 .vrc-proof-copy .pkg-list { margin: 14px 0 18px; padding-left: 18px; list-style: disc; color: var(--slate); font-size: 14px; line-height: 1.7; }
 .project-visual.sugar { background: var(--canvas-deep); }
+/* Pool Sparkle tone: the client brand teal (top bar of poolss.co.za). */
+.project-visual.pools { background: #dcf1f6; }
+.case-header-pools, .case-hero-pools, .case-depth-pools { background: #13566a; color: #fff; }
+.case-services-pools { background: #0e4352; }
 .drb-film { display: block; width: min(360px, 100%); margin: 0 auto; border-radius: 14px; background: var(--midnight); }
 .drb-film-section { padding: 72px 0 0; text-align: center; }
 .drb-film-section h2 { margin: 10px 0 28px; }
